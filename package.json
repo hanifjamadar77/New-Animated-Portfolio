@@ -1,0 +1,7 @@
+{
+  "name": "hanif-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Neon 3D portfolio (React + Three.js, no build step)",
+  "scripts": { "start": "npx serve ." }
+}
